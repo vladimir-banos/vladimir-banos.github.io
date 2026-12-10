@@ -67,3 +67,4 @@ Extracurricular Activities
 * **Mentor, Mentoring Program**, Universidad de Piura, Aug. 2025–Aug. 2026: academic support for first-year students
 * **Member**, SÚMATE Student Organization, UDEP
 * **President, UDEP Football League:** management and organization of the teams Óptimos (2023–present) and Econométricos (2025–present)
+* **Volunteer, Todos Somos Piura**, Dec. 2026–present: support for the population affected by the El Niño phenomenon
