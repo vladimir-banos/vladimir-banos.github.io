@@ -12,7 +12,7 @@ site_theme               : "default"
 title                    : "Vladimir Baños"
 title_separator          : "-"
 name                     : &name "Vladimir Baños"
-description              : &description "Economics researcher at Universidad de Piura (UDEP). Research interests: applied microeconomics, industrial organization, and development economics in Peru and Latin America."
+description              : &description "Economics student and research assistant at Universidad de Piura (UDEP). Applied microeconomics and econometrics: industrial organization, game theory and contracts, political economy, and development."
 url                      : "https://vladimir-banos.github.io"
 baseurl                  : ""
 repository               : "vladimir-banos/vladimir-banos.github.io"
@@ -23,11 +23,11 @@ author:
   avatar           : "profile.png"
   name             : "Vladimir Baños"
   pronouns         :
-  bio              : "Economics researcher at Universidad de Piura (UDEP). Research interests: applied microeconomics, industrial organization, and development economics in Peru and Latin America."
+  bio              : "Economics student and research assistant at Universidad de Piura (UDEP). Applied microeconomics and econometrics: industrial organization, game theory and contracts, political economy, and development."
   location         : "Piura, Peru"
   employer         :
   uri              :
-  email            : "hristo.banos@alum.udep.edu.pe"
+  email            : "vladimirbanoscalle@gmail.com"
 
   # Academic websites
   academia         :
@@ -62,7 +62,7 @@ author:
   keybase          :
   instagram        :
   lastfm           :
-  linkedin         :
+  linkedin         : "vladimir-baños-calle"
   mastodon         :
   medium           :
   pinterest        :
